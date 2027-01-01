@@ -1,0 +1,638 @@
+{
+ "bootstrap": {
+  "asOf": "2027-01-01T19:54:12.774Z",
+  "snapshot": {
+   "asOf": "2027-01-01T19:54:12.774Z",
+   "universe": 96,
+   "tiers": {
+    "leading": 13,
+    "mediocre": 20,
+    "lagging": 63
+   },
+   "pctAboveRising9": 25,
+   "pctAboveRising21": 38.5,
+   "liquidLeaders": [
+    {
+     "name": "ANT",
+     "theme": "AI Models & Data",
+     "rs": 69.9,
+     "todayPct": -5.65,
+     "weekPct": -5.37,
+     "dollarVolM": 15859.1,
+     "adrPct": 8.13
+    },
+    {
+     "name": "AVGO",
+     "theme": "AI Compute Chips",
+     "rs": 60.1,
+     "todayPct": -1.74,
+     "weekPct": -3.2,
+     "dollarVolM": 5499.7,
+     "adrPct": 3.78
+    },
+    {
+     "name": "PANW",
+     "theme": "Cybersecurity",
+     "rs": 76.8,
+     "todayPct": -1.67,
+     "weekPct": 3.54,
+     "dollarVolM": 2968.7,
+     "adrPct": 4.43
+    },
+    {
+     "name": "CSCO",
+     "theme": "AI Hardware & Networking",
+     "rs": 75.2,
+     "todayPct": -2.23,
+     "weekPct": 2.46,
+     "dollarVolM": 3136.7,
+     "adrPct": 3.82
+    },
+    {
+     "name": "MRNA",
+     "theme": "Biotech",
+     "rs": 67.6,
+     "todayPct": -1.87,
+     "weekPct": 1.15,
+     "dollarVolM": 1305.1,
+     "adrPct": 7.12
+    },
+    {
+     "name": "RBRK",
+     "theme": "Cybersecurity",
+     "rs": 99,
+     "todayPct": 2.03,
+     "weekPct": 18.92,
+     "dollarVolM": 1285.8,
+     "adrPct": 6.98
+    },
+    {
+     "name": "APP",
+     "theme": "AdTech",
+     "rs": 81.7,
+     "todayPct": -0.38,
+     "weekPct": -0.65,
+     "dollarVolM": 1414,
+     "adrPct": 5.2
+    },
+    {
+     "name": "PLTR",
+     "theme": "AI Models & Data",
+     "rs": 64.4,
+     "todayPct": -1.12,
+     "weekPct": 1.3,
+     "dollarVolM": 3189.5,
+     "adrPct": 3.69
+    },
+    {
+     "name": "CRWD",
+     "theme": "Cybersecurity",
+     "rs": 63.8,
+     "todayPct": -0.93,
+     "weekPct": 4.86,
+     "dollarVolM": 2249.7,
+     "adrPct": 4.92
+    },
+    {
+     "name": "FTNT",
+     "theme": "Cybersecurity",
+     "rs": 83.4,
+     "todayPct": -0.54,
+     "weekPct": 7.15,
+     "dollarVolM": 978.4,
+     "adrPct": 5.04
+    }
+   ],
+   "themeCandidates": [
+    {
+     "group": "Copper & Steel",
+     "groupSize": 18,
+     "moverCount": 4,
+     "medianToday": 14.86,
+     "medianWeek": 9.18,
+     "status": "new",
+     "movers": [
+      {
+       "name": "TGB",
+       "todayPct": 24.18,
+       "weekPct": 15.97,
+       "relVol": 8.9,
+       "dollarVolM": 166.3
+      },
+      {
+       "name": "IE",
+       "todayPct": 16.67,
+       "weekPct": 9.61,
+       "relVol": 2.84,
+       "dollarVolM": 49.8
+      },
+      {
+       "name": "HBM",
+       "todayPct": 13.05,
+       "weekPct": 8.09,
+       "relVol": 3.42,
+       "dollarVolM": 230.7
+      },
+      {
+       "name": "FCX",
+       "todayPct": 12.53,
+       "weekPct": 8.75,
+       "relVol": 3.99,
+       "dollarVolM": 2403.7
+      }
+     ]
+    }
+   ],
+   "verdict": {
+    "call": "Long leaders only. Small.",
+    "direction": "Small net long",
+    "exposure": "Selective. Normal-small size, pullbacks only.",
+    "plain": "Long cybersecurity (PANW, CRWD, NET). Small long only: PLTR, CSCO, TXG. Normal-small size, pullbacks only. Not a press tape and not a short tape yet \u2014 breadth has to prove more first.",
+    "board": [
+     {
+      "theme": "Cybersecurity",
+      "action": "Long",
+      "names": [
+       "PANW",
+       "CRWD",
+       "NET"
+      ],
+      "leading": 5,
+      "lagging": 1,
+      "count": 6
+     },
+     {
+      "theme": "AI Models & Data",
+      "action": "Long name only",
+      "names": [
+       "PLTR"
+      ],
+      "leading": 1,
+      "lagging": 0,
+      "count": 1
+     },
+     {
+      "theme": "AI Hardware & Networking",
+      "action": "Long name only",
+      "names": [
+       "CSCO"
+      ],
+      "leading": 2,
+      "lagging": 2,
+      "count": 5
+     },
+     {
+      "theme": "Biotech leader",
+      "action": "Long name only",
+      "names": [
+       "TXG"
+      ],
+      "leading": 1,
+      "lagging": 6,
+      "count": 10
+     },
+     {
+      "theme": "Crypto",
+      "action": "Short weak names",
+      "names": [
+       "MSTR",
+       "ASST",
+       "COIN",
+       "HUT",
+       "CRCL"
+      ],
+      "leading": 0,
+      "lagging": 8,
+      "count": 8
+     },
+     {
+      "theme": "Optical & Interconnect",
+      "action": "Short weak names",
+      "names": [
+       "AAOI",
+       "CRDO",
+       "AXTI",
+       "ALAB",
+       "CIEN"
+      ],
+      "leading": 0,
+      "lagging": 8,
+      "count": 8
+     },
+     {
+      "theme": "Semi Equipment & Foundry",
+      "action": "Short weak names",
+      "names": [
+       "AMAT",
+       "LRCX",
+       "TER",
+       "KLAC",
+       "TSEM"
+      ],
+      "leading": 0,
+      "lagging": 7,
+      "count": 7
+     },
+     {
+      "theme": "Biotech",
+      "action": "Short weak names",
+      "names": [
+       "SLS",
+       "VKTX",
+       "TWST",
+       "CDNA",
+       "ERAS"
+      ],
+      "leading": 1,
+      "lagging": 6,
+      "count": 10
+     },
+     {
+      "theme": "GPU Cloud",
+      "action": "Short weak names",
+      "names": [
+       "APLD",
+       "IREN",
+       "CORZ",
+       "NBIS",
+       "CRWV"
+      ],
+      "leading": 0,
+      "lagging": 5,
+      "count": 5
+     },
+     {
+      "theme": "Consumer & Retail",
+      "action": "Short weak names",
+      "names": [
+       "RH",
+       "WHR",
+       "VSXY",
+       "CELH"
+      ],
+      "leading": 0,
+      "lagging": 4,
+      "count": 4
+     },
+     {
+      "theme": "Space",
+      "action": "Short weak names",
+      "names": [
+       "VSAT",
+       "ASTS",
+       "RKLB",
+       "PL"
+      ],
+      "leading": 0,
+      "lagging": 4,
+      "count": 5
+     },
+     {
+      "theme": "AI Compute Chips",
+      "action": "Short weak names",
+      "names": [
+       "NVDA",
+       "CBRS",
+       "MRVL",
+       "AMD"
+      ],
+      "leading": 0,
+      "lagging": 4,
+      "count": 5
+     },
+     {
+      "theme": "Memory & Storage",
+      "action": "Short weak names",
+      "names": [
+       "SNDK",
+       "MU"
+      ],
+      "leading": 0,
+      "lagging": 2,
+      "count": 4
+     },
+     {
+      "theme": "Cloud Software",
+      "action": "Short weak names",
+      "names": [
+       "DOCN",
+       "ORCL"
+      ],
+      "leading": 1,
+      "lagging": 2,
+      "count": 3
+     },
+     {
+      "theme": "Quantum Computing",
+      "action": "Avoid",
+      "names": [],
+      "leading": 0,
+      "lagging": 0,
+      "count": 2
+     },
+     {
+      "theme": "Semis",
+      "action": "Avoid",
+      "names": [],
+      "leading": 0,
+      "lagging": 1,
+      "count": 2
+     },
+     {
+      "theme": "Rare earth",
+      "action": "Avoid",
+      "names": [
+       "CRML",
+       "MP"
+      ],
+      "leading": 2,
+      "lagging": 1,
+      "count": 4
+     },
+     {
+      "theme": "Internet & E-commerce",
+      "action": "Avoid",
+      "names": [],
+      "leading": 0,
+      "lagging": 2,
+      "count": 5
+     },
+     {
+      "theme": "Power & Grid",
+      "action": "Avoid",
+      "names": [],
+      "leading": 0,
+      "lagging": 2,
+      "count": 5
+     }
+    ]
+   }
+  }
+ },
+ "insider": {
+  "asOf": "2027-01-01T19:54:29.307Z",
+  "latestFiled": "2026-12-21",
+  "priceAsOf": "2026-12-31",
+  "stats": {
+   "alertCount": 23,
+   "universeTotal": 154,
+   "totalAlertValue": 230548537
+  },
+  "ranking": [
+   {
+    "ticker": "MCHP",
+    "issuer": "Microchip Technology",
+    "score": 39,
+    "verdict": "Watch pullback",
+    "reason": "CEO buying \u2014 $2M",
+    "total": 1977600,
+    "latestFiledDate": "2026-12-21",
+    "pctVsInsider": 0.02
+   },
+   {
+    "ticker": "HOOD",
+    "issuer": "Robinhood Markets",
+    "score": 36,
+    "verdict": "Watch pullback",
+    "reason": "Director, own money, 2 buy days \u2014 $30M",
+    "total": 29938747,
+    "latestFiledDate": "2026-12-15",
+    "pctVsInsider": 0.081
+   },
+   {
+    "ticker": "KDP",
+    "issuer": "Keurig Dr Pepper",
+    "score": 34,
+    "verdict": "Watch pullback",
+    "reason": "Director, own money \u2014 $323K",
+    "total": 323300,
+    "latestFiledDate": "2026-12-16",
+    "pctVsInsider": 0.021
+   },
+   {
+    "ticker": "MELI",
+    "issuer": "MercadoLibre",
+    "score": 29,
+    "verdict": "Pass",
+    "reason": "Director, own money \u2014 $5M",
+    "total": 5027851,
+    "latestFiledDate": "2026-12-10",
+    "pctVsInsider": 0.029
+   },
+   {
+    "ticker": "GEV",
+    "issuer": "GE Vernova",
+    "score": 29,
+    "verdict": "Pass",
+    "reason": "Director, own money \u2014 $1M",
+    "total": 1043096,
+    "latestFiledDate": "2026-12-15",
+    "pctVsInsider": 0.146
+   },
+   {
+    "ticker": "COHR",
+    "issuer": "Coherent",
+    "score": 23,
+    "verdict": "Pass",
+    "reason": "CEO buying + director, 3 insiders, 6 buy days \u2014 $53M",
+    "total": 53293152,
+    "latestFiledDate": "2026-11-30",
+    "pctVsInsider": 0.209
+   },
+   {
+    "ticker": "APLD",
+    "issuer": "Applied Digital",
+    "score": 18,
+    "verdict": "Pass",
+    "reason": "Director, own money, 2 insiders, 2 buy days \u2014 $2M",
+    "total": 1519850,
+    "latestFiledDate": "2026-12-01",
+    "pctVsInsider": -0.19
+   },
+   {
+    "ticker": "DKNG",
+    "issuer": "DraftKings",
+    "score": 17,
+    "verdict": "Pass",
+    "reason": "CFO buying + director, 3 insiders, 3 buy days \u2014 $1M",
+    "total": 1450887,
+    "latestFiledDate": "2026-11-17",
+    "pctVsInsider": -0.053
+   },
+   {
+    "ticker": "TSM",
+    "issuer": "Taiwan Semiconductor",
+    "score": 14,
+    "verdict": "Too late",
+    "reason": "CEO + CFO buying together, 32 insiders, 5 buy days \u2014 $1M",
+    "total": 1290937,
+    "latestFiledDate": "2026-11-20",
+    "pctVsInsider": 1.593
+   },
+   {
+    "ticker": "ALNY",
+    "issuer": "Alnylam Pharmaceuticals",
+    "score": 11,
+    "verdict": "Pass",
+    "reason": "Director, own money, 2 insiders, 2 buy days \u2014 $543K",
+    "total": 543126,
+    "latestFiledDate": "2026-11-12",
+    "pctVsInsider": 0.102
+   }
+  ],
+  "calendar": [
+   {
+    "date": "2026-12-21",
+    "filed": 1,
+    "bought": 0
+   },
+   {
+    "date": "2026-12-18",
+    "filed": 0,
+    "bought": 2
+   },
+   {
+    "date": "2026-12-16",
+    "filed": 1,
+    "bought": 0
+   },
+   {
+    "date": "2026-12-15",
+    "filed": 2,
+    "bought": 1
+   },
+   {
+    "date": "2026-12-11",
+    "filed": 0,
+    "bought": 4
+   },
+   {
+    "date": "2026-12-10",
+    "filed": 1,
+    "bought": 0
+   },
+   {
+    "date": "2026-12-08",
+    "filed": 0,
+    "bought": 2
+   },
+   {
+    "date": "2026-12-01",
+    "filed": 2,
+    "bought": 0
+   }
+  ]
+ },
+ "moneyflow": {
+  "asOf": "2026-12-30T21:00:00Z",
+  "asOfLabel": "Dec 30, 2026",
+  "flowWindow": "Dec 23\u2013Dec 30, 2026 (last 5 sessions)",
+  "stale": true,
+  "staleDays": 2,
+  "staleText": "Stale \u2014 2 days old. Do not trade on this as current flow.",
+  "nextUpdateLabel": "Sat, Jan 2, 2027 \u00b7 11:00 AM",
+  "sharpMoneyDate": "Dec 28, 2026",
+  "verdict": {
+   "headline": "Money in over the last 5 sessions. Sharp money grew its S&P short.",
+   "netFlowUsd": 2729427794,
+   "why": {
+    "proven": "the window is the last 5 published sessions, Dec 23, Dec 24, Dec 28, Dec 29, Dec 30.",
+    "estimated": "nothing in the shape names a driver. No one-day print dominates.",
+    "unknown": "the actual buyer. Creations cannot name who, or why."
+   }
+  },
+  "moneyIn": {
+   "title": "Money in",
+   "big": "+$7.79B",
+   "rows": [
+    {
+     "ticker": "RSP",
+     "name": "Equal weight (+2.1%)",
+     "amount": "+$2.26B"
+    },
+    {
+     "ticker": "QQQ",
+     "name": "Nasdaq (+0.4%)",
+     "amount": "+$1.94B"
+    },
+    {
+     "ticker": "XLK",
+     "name": "Tech (+0.6%)",
+     "amount": "+$709M"
+    },
+    {
+     "ticker": "LQD",
+     "name": "Corporate bonds (+1.7%)",
+     "amount": "+$597M"
+    },
+    {
+     "ticker": "TLT",
+     "name": "Long bonds (+1.1%)",
+     "amount": "+$567M"
+    },
+    {
+     "ticker": "HYG",
+     "name": "High-yield bonds (+2.9%)",
+     "amount": "+$540M"
+    }
+   ]
+  },
+  "moneyOut": {
+   "title": "Money out",
+   "big": "\u2212$5.06B",
+   "rows": [
+    {
+     "ticker": "IWM",
+     "name": "Small caps (\u22122.3%)",
+     "amount": "\u2212$1.70B"
+    },
+    {
+     "ticker": "XLF",
+     "name": "Financials (\u22122.0%)",
+     "amount": "\u2212$1.02B"
+    },
+    {
+     "ticker": "SPY",
+     "name": "S&P 500 (\u22120.1%)",
+     "amount": "\u2212$857M"
+    },
+    {
+     "ticker": "GLD",
+     "name": "Gold (\u22120.3%)",
+     "amount": "\u2212$397M"
+    }
+   ]
+  },
+  "sharpMoney": {
+   "title": "Sharp money",
+   "big": "Shorts grew",
+   "rows": [
+    {
+     "ticker": "10Y",
+     "name": "Short now \u2212804,483",
+     "amount": "\u221271,277"
+    },
+    {
+     "ticker": "S&P",
+     "name": "Short now \u2212142,663",
+     "amount": "\u221230,512"
+    },
+    {
+     "ticker": "Gold",
+     "name": "Long now +166,059",
+     "amount": "\u22123,754"
+    },
+    {
+     "ticker": "Russell",
+     "name": "Short now \u221248,608",
+     "amount": "+2,644"
+    },
+    {
+     "ticker": "Nasdaq",
+     "name": "Long now +40,290",
+     "amount": "\u2212919"
+    }
+   ]
+  }
+ }
+}
