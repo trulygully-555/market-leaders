@@ -1,0 +1,29 @@
+name: Backup push (hybrid fallback)
+
+# Fallback only. Primary update is Muse: space scan -> push weekdays
+# 17:10 ET. This runs after that window and no-ops if today's bootstrap
+# snapshot already landed in Neon. Two UTC crons cover DST: 22:10 UTC is
+# 17:10 EST / 18:10 EDT, 23:10 UTC is 18:10 EST / 19:10 EDT. The stale
+# check in backup-push.mjs makes the second run a no-op.
+on:
+  schedule:
+    - cron: "10 22 * * 1-5"
+    - cron: "10 23 * * 1-5"
+  workflow_dispatch:
+
+jobs:
+  backup-push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - name: Stale-check, then backup scan + push if primary missed
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          ALPACA_API_KEY_ID: ${{ secrets.ALPACA_API_KEY_ID }}
+          ALPACA_API_SECRET_KEY: ${{ secrets.ALPACA_API_SECRET_KEY }}
+        run: node scripts/backup-push.mjs
