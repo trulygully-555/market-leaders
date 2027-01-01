@@ -365,9 +365,43 @@
       "lagging": 2,
       "count": 5
      }
+    ],
+    "headline": "QQQ is rising but fewer stocks are joining in. Buy prepared leaders on pullbacks, small size. Not time to press, not time to short.",
+    "exposureLevel": 2,
+    "flipsUp": [
+     "IWM reclaims rising 50 EMA and stops lagging QQQ.",
+     "Tier migration turns: upgrades beat downgrades for a week.",
+     "% above rising 9 EMA pushes back over 55\u201360%.",
+     "SOXX reclaims 50 EMA with leaders holding pullbacks."
+    ],
+    "flipsDown": [
+     "QQQ loses rising 9 EMA after extension, then 21 EMA.",
+     "Final leader in the leading theme climax-reverses on volume.",
+     "Downgrades pile up while QQQ sits near highs.",
+     "Failed breakouts multiply in former leaders \u2014 flip to short prep."
     ]
+   },
+   "migration": "leading +0, lagging +0 vs Jan 1, 9:18 AM",
+   "intraday": false
+  },
+  "history": [
+   {
+    "createdAt": "2027-01-01T19:54:12.777Z",
+    "verdict": "Long leaders only. Small."
+   },
+   {
+    "createdAt": "2027-01-01T14:18:03.520Z",
+    "verdict": "Long leaders only. Small."
+   },
+   {
+    "createdAt": "2026-12-31T21:24:13.921Z",
+    "verdict": "Long leaders only. Small."
+   },
+   {
+    "createdAt": "2026-12-31T02:54:40.802Z",
+    "verdict": "Long leaders only. Small."
    }
-  }
+  ]
  },
  "insider": {
   "asOf": "2027-01-01T19:54:29.307Z",
@@ -539,7 +573,8 @@
     "proven": "the window is the last 5 published sessions, Dec 23, Dec 24, Dec 28, Dec 29, Dec 30.",
     "estimated": "nothing in the shape names a driver. No one-day print dominates.",
     "unknown": "the actual buyer. Creations cannot name who, or why."
-   }
+   },
+   "body": "Net +$2.73B in across 25 funds, Dec 23\u2013Dec 30. Biggest in: RSP +$2.26B, QQQ +$1.94B. Biggest out: IWM \u2212$1.70B, XLF \u2212$1.02B. 6 of 11 sectors took money in. The 25 overlap (sectors sit inside SPY/QQQ), so the net is a scale read, not money entering the market."
   },
   "moneyIn": {
    "title": "Money in",
@@ -575,7 +610,9 @@
      "name": "High-yield bonds (+2.9%)",
      "amount": "+$540M"
     }
-   ]
+   ],
+   "sub": "Biggest inflows, share of fund in brackets",
+   "note": "Biggest scaled inflow: HYG +$540M is +2.9% of its fund. 6 of 11 sectors took money in."
   },
   "moneyOut": {
    "title": "Money out",
@@ -601,7 +638,9 @@
      "name": "Gold (\u22120.3%)",
      "amount": "\u2212$397M"
     }
-   ]
+   ],
+   "sub": "Biggest outflows",
+   "note": "Biggest scaled outflow: USO \u2212$118M is \u22126.9% of its fund. 12 of 25 funds lost money over the 5 sessions."
   },
   "sharpMoney": {
    "title": "Sharp money",
@@ -632,7 +671,9 @@
      "name": "Long now +40,290",
      "amount": "\u2212919"
     }
-   ]
+   ],
+   "sub": "Futures positions Dec 28, change vs Dec 21",
+   "note": "Shorts grew in 4 of these 5 markets. Positions are as of Dec 28; the report lands Friday."
   }
  }
 }
