@@ -227,6 +227,5 @@ export default function Tabs({ data }) {
     {tab === "today" && <Today data={data} />}
     {tab === "insider" && <Insider data={data} />}
     {tab === "money" && <Money data={data} />}
-    <footer>Updated daily after the close. Not financial advice.</footer>
   </main>;
 }
