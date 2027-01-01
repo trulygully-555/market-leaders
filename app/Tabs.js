@@ -15,7 +15,7 @@ function Leaders({ rows }) {
     const x = a[sort.k], y = b[sort.k];
     return (typeof x === "string" ? x.localeCompare(y) : x - y) * sort.d;
   });
-  return <div className="scroll"><table>
+  return <><div className="scroll"><table>
     <thead><tr>{cols.map(([k, label, c]) =>
       <th key={k} className={c}><button className={sort?.k === k ? "on" : ""} onClick={() => setSort(s => ({ k, d: s?.k === k ? -s.d : 1 }))}>{label}{sort?.k === k ? (sort.d > 0 ? " ↑" : " ↓") : " ↕"}</button></th>)}</tr></thead>
     <tbody>{list.map(r => <tr key={r.name}>
@@ -27,7 +27,8 @@ function Leaders({ rows }) {
       <td className={`r ${cls(r.weekPct)}`}>{fmtPct(r.weekPct)}</td>
       <td className="r">{fmtVol(r.dollarVolM)}</td>
       <td className="r">{r.adrPct.toFixed(1)}</td>
-    </tr>)}</tbody></table></div>;
+    </tr>)}</tbody></table></div>
+  <div className="tickers-row">{rows.map(r => r.name).join(", ")}</div></>;
 }
 
 function Strip({ data, top }) {
