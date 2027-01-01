@@ -7,7 +7,9 @@ Next.js on Vercel, Neon Postgres, data pushed daily from the Market Monitor spac
 1. Export space payloads (getbootstrap, gethome, getmoneyflow) into data/seed.json shape {bootstrap, insider, moneyflow}.
 2. Run: node --env-file=.env.local scripts/push-data.mjs
 
-Site reads Neon server-side, falls back to data/seed.json if the database is empty.
+Site reads Neon server-side and fails loudly if the database is unreachable
+or empty. data/seed.json is only a push input / dev fixture, never a runtime
+fallback: stale seed must not pose as live data.
 Schema: db/schema.sql. Plan: PLAN.md.
 
 ## Hybrid backup (fallback, added Jan 1 2027)

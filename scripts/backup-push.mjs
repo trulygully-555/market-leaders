@@ -13,7 +13,6 @@
 // Usage: node scripts/backup-push.mjs [--dry-run] [--force]
 import { neon } from "@neondatabase/serverless";
 import { execFileSync } from "child_process";
-import { readFileSync } from "fs";
 
 const dryRun = process.argv.includes("--dry-run");
 const force = process.argv.includes("--force");
@@ -32,13 +31,16 @@ if (latest && latestDateET === todayET && !force) {
   console.log("Primary push already landed today. Backup no-op.");
   process.exit(0);
 }
+// Fail loudly: no seed fallback. Carrying a stale seed verdict forward as a
+// fresh backup snapshot would mask an empty/broken Neon.
+if (!latest?.payload) { console.error("No bootstrap snapshot in Neon to carry forward; refusing seed fallback. Run the primary push (scripts/push-data.mjs) first."); process.exit(1); }
 if (dryRun) { console.log("Dry run: would run backup scan and upsert bootstrap."); process.exit(0); }
 
 const scanOut = execFileSync("node", ["scripts/backup-scan.mjs"], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
 const scan = JSON.parse(scanOut.slice(scanOut.indexOf("{")));
 if (!scan.leaders?.length) { console.error("Backup scan returned no leaders; not pushing."); process.exit(1); }
 
-const base = latest?.payload || JSON.parse(readFileSync("data/seed.json", "utf8")).bootstrap;
+const base = latest.payload;
 const now = new Date().toISOString();
 const payload = structuredClone(base);
 payload.asOf = now;
@@ -51,7 +53,7 @@ payload.snapshot.backup = {
   unknownThemes: scan.meta.unknownThemes,
 };
 payload.snapshot.migration = `backup scan, verdict carried from ${String(base.snapshot?.asOf || "").slice(0, 10)}`;
-payload.history = [{ createdAt: now, verdict: payload.snapshot.verdict?.call || "" }, ...(payload.history || [])].slice(0, 4);
+payload.history = [{ createdAt: now, verdict: payload.snapshot.verdict?.call || "" }, ...(payload.history || [])]; // UI renders the full history list; no cap
 
 await sql`insert into snapshots (kind, as_of, payload) values ('bootstrap', ${now}, ${JSON.stringify(payload)}::jsonb)
   on conflict (kind, as_of) do update set payload = excluded.payload, created_at = now()`;
