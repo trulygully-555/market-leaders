@@ -1,16 +1,16 @@
 {
  "bootstrap": {
-  "asOf": "2027-01-01T21:21:00.144Z",
+  "asOf": "2027-01-02T00:04:01.055Z",
   "snapshot": {
-   "asOf": "2027-01-01T21:21:00.144Z",
-   "universe": 96,
+   "asOf": "2027-01-02T00:04:01.055Z",
+   "universe": 109,
    "tiers": {
-    "leading": 13,
-    "mediocre": 20,
-    "lagging": 63
+    "leading": 14,
+    "mediocre": 21,
+    "lagging": 74
    },
-   "pctAboveRising9": 25,
-   "pctAboveRising21": 38.5,
+   "pctAboveRising9": 22.9,
+   "pctAboveRising21": 35.8,
    "liquidLeaders": [
     {
      "name": "ANT",
@@ -147,7 +147,7 @@
     "call": "Long leaders only. Small.",
     "direction": "Small net long",
     "exposure": "Selective. Normal-small size, pullbacks only.",
-    "plain": "Long cybersecurity (PANW, CRWD, NET). Small long only: PLTR, CSCO, TXG. Normal-small size, pullbacks only. Not a press tape and not a short tape yet \u2014 breadth has to prove more first.",
+    "plain": "Long cybersecurity (PANW, CRWD, NET). Small long only: PLTR, CSCO, TXG. Normal-small size, pullbacks only. Not a press tape and not a short tape yet — breadth has to prove more first.",
     "board": [
      {
       "theme": "Cybersecurity",
@@ -195,15 +195,15 @@
       "theme": "Crypto",
       "action": "Short weak names",
       "names": [
+       "MARA",
        "MSTR",
        "ASST",
        "COIN",
-       "HUT",
-       "CRCL"
+       "HUT"
       ],
       "leading": 0,
-      "lagging": 8,
-      "count": 8
+      "lagging": 10,
+      "count": 10
      },
      {
       "theme": "Optical & Interconnect",
@@ -218,6 +218,20 @@
       "leading": 0,
       "lagging": 8,
       "count": 8
+     },
+     {
+      "theme": "GPU Cloud",
+      "action": "Short weak names",
+      "names": [
+       "APLD",
+       "WULF",
+       "IREN",
+       "CORZ",
+       "NBIS"
+      ],
+      "leading": 0,
+      "lagging": 7,
+      "count": 7
      },
      {
       "theme": "Semi Equipment & Foundry",
@@ -248,31 +262,18 @@
       "count": 10
      },
      {
-      "theme": "GPU Cloud",
-      "action": "Short weak names",
-      "names": [
-       "APLD",
-       "IREN",
-       "CORZ",
-       "NBIS",
-       "CRWV"
-      ],
-      "leading": 0,
-      "lagging": 5,
-      "count": 5
-     },
-     {
       "theme": "Consumer & Retail",
       "action": "Short weak names",
       "names": [
        "RH",
        "WHR",
        "VSXY",
+       "GME",
        "CELH"
       ],
       "leading": 0,
-      "lagging": 4,
-      "count": 4
+      "lagging": 5,
+      "count": 5
      },
      {
       "theme": "Space",
@@ -301,6 +302,29 @@
       "count": 5
      },
      {
+      "theme": "Quantum Computing",
+      "action": "Short weak names",
+      "names": [
+       "QBTS",
+       "RGTI",
+       "LAES"
+      ],
+      "leading": 0,
+      "lagging": 3,
+      "count": 5
+     },
+     {
+      "theme": "Nuclear & Uranium",
+      "action": "Short weak names",
+      "names": [
+       "SMR",
+       "OKLO"
+      ],
+      "leading": 0,
+      "lagging": 2,
+      "count": 2
+     },
+     {
       "theme": "Memory & Storage",
       "action": "Short weak names",
       "names": [
@@ -323,19 +347,21 @@
       "count": 3
      },
      {
-      "theme": "Quantum Computing",
-      "action": "Avoid",
-      "names": [],
-      "leading": 0,
-      "lagging": 0,
-      "count": 2
-     },
-     {
       "theme": "Semis",
       "action": "Avoid",
       "names": [],
       "leading": 0,
       "lagging": 1,
+      "count": 2
+     },
+     {
+      "theme": "Defense",
+      "action": "Avoid",
+      "names": [
+       "ONDS"
+      ],
+      "leading": 1,
+      "lagging": 0,
       "count": 2
      },
      {
@@ -371,34 +397,34 @@
     "flipsUp": [
      "IWM reclaims rising 50 EMA and stops lagging QQQ.",
      "Tier migration turns: upgrades beat downgrades for a week.",
-     "% above rising 9 EMA pushes back over 55\u201360%.",
+     "% above rising 9 EMA pushes back over 55–60%.",
      "SOXX reclaims 50 EMA with leaders holding pullbacks."
     ],
     "flipsDown": [
      "QQQ loses rising 9 EMA after extension, then 21 EMA.",
      "Final leader in the leading theme climax-reverses on volume.",
      "Downgrades pile up while QQQ sits near highs.",
-     "Failed breakouts multiply in former leaders \u2014 flip to short prep."
+     "Failed breakouts multiply in former leaders — flip to short prep."
     ]
    },
-   "migration": "leading +0, lagging +0 vs Jan 1, 2:54 PM",
+   "migration": "leading +0, lagging +0 vs Jan 1, 7:00 PM",
    "intraday": false
   },
   "history": [
+   {
+    "createdAt": "2027-01-02T00:04:01.084Z",
+    "verdict": "Long leaders only. Small."
+   },
+   {
+    "createdAt": "2027-01-02T00:00:48.033Z",
+    "verdict": "Long leaders only. Small."
+   },
    {
     "createdAt": "2027-01-01T21:21:00.146Z",
     "verdict": "Long leaders only. Small."
    },
    {
     "createdAt": "2027-01-01T19:54:12.777Z",
-    "verdict": "Long leaders only. Small."
-   },
-   {
-    "createdAt": "2027-01-01T14:18:03.520Z",
-    "verdict": "Long leaders only. Small."
-   },
-   {
-    "createdAt": "2026-12-31T21:24:13.921Z",
     "verdict": "Long leaders only. Small."
    }
   ]
@@ -416,9 +442,9 @@
    {
     "ticker": "MCHP",
     "issuer": "Microchip Technology",
-    "score": 39,
+    "score": 38,
     "verdict": "Watch pullback",
-    "reason": "CEO buying \u2014 $2M",
+    "reason": "CEO buying — $2M",
     "total": 1977600,
     "latestFiledDate": "2026-12-21",
     "pctVsInsider": 0.02
@@ -426,9 +452,9 @@
    {
     "ticker": "HOOD",
     "issuer": "Robinhood Markets",
-    "score": 36,
+    "score": 35,
     "verdict": "Watch pullback",
-    "reason": "Director, own money, 2 buy days \u2014 $30M",
+    "reason": "Director, own money, 2 buy days — $30M",
     "total": 29938747,
     "latestFiledDate": "2026-12-15",
     "pctVsInsider": 0.081
@@ -436,9 +462,9 @@
    {
     "ticker": "KDP",
     "issuer": "Keurig Dr Pepper",
-    "score": 34,
+    "score": 33,
     "verdict": "Watch pullback",
-    "reason": "Director, own money \u2014 $323K",
+    "reason": "Director, own money — $323K",
     "total": 323300,
     "latestFiledDate": "2026-12-16",
     "pctVsInsider": 0.021
@@ -446,9 +472,9 @@
    {
     "ticker": "MELI",
     "issuer": "MercadoLibre",
-    "score": 29,
+    "score": 28,
     "verdict": "Pass",
-    "reason": "Director, own money \u2014 $5M",
+    "reason": "Director, own money — $5M",
     "total": 5027851,
     "latestFiledDate": "2026-12-10",
     "pctVsInsider": 0.029
@@ -456,9 +482,9 @@
    {
     "ticker": "GEV",
     "issuer": "GE Vernova",
-    "score": 29,
+    "score": 28,
     "verdict": "Pass",
-    "reason": "Director, own money \u2014 $1M",
+    "reason": "Director, own money — $1M",
     "total": 1043096,
     "latestFiledDate": "2026-12-15",
     "pctVsInsider": 0.146
@@ -466,9 +492,9 @@
    {
     "ticker": "COHR",
     "issuer": "Coherent",
-    "score": 23,
+    "score": 22,
     "verdict": "Pass",
-    "reason": "CEO buying + director, 3 insiders, 6 buy days \u2014 $53M",
+    "reason": "CEO buying + director, 3 insiders, 6 buy days — $53M",
     "total": 53293152,
     "latestFiledDate": "2026-11-30",
     "pctVsInsider": 0.209
@@ -476,9 +502,9 @@
    {
     "ticker": "APLD",
     "issuer": "Applied Digital",
-    "score": 18,
+    "score": 17,
     "verdict": "Pass",
-    "reason": "Director, own money, 2 insiders, 2 buy days \u2014 $2M",
+    "reason": "Director, own money, 2 insiders, 2 buy days — $2M",
     "total": 1519850,
     "latestFiledDate": "2026-12-01",
     "pctVsInsider": -0.19
@@ -486,9 +512,9 @@
    {
     "ticker": "DKNG",
     "issuer": "DraftKings",
-    "score": 17,
+    "score": 16,
     "verdict": "Pass",
-    "reason": "CFO buying + director, 3 insiders, 3 buy days \u2014 $1M",
+    "reason": "CFO buying + director, 3 insiders, 3 buy days — $1M",
     "total": 1450887,
     "latestFiledDate": "2026-11-17",
     "pctVsInsider": -0.053
@@ -498,20 +524,20 @@
     "issuer": "Taiwan Semiconductor",
     "score": 14,
     "verdict": "Too late",
-    "reason": "CEO + CFO buying together, 32 insiders, 5 buy days \u2014 $1M",
+    "reason": "CEO + CFO buying together, 32 insiders, 5 buy days — $1M",
     "total": 1290937,
     "latestFiledDate": "2026-11-20",
     "pctVsInsider": 1.593
    },
    {
-    "ticker": "ALNY",
-    "issuer": "Alnylam Pharmaceuticals",
+    "ticker": "ASTS",
+    "issuer": "AST SpaceMobile",
     "score": 11,
     "verdict": "Pass",
-    "reason": "Director, own money, 2 insiders, 2 buy days \u2014 $543K",
-    "total": 543126,
-    "latestFiledDate": "2026-11-12",
-    "pctVsInsider": 0.102
+    "reason": "Director, own money — $1M",
+    "total": 1025401,
+    "latestFiledDate": "2026-11-24",
+    "pctVsInsider": 0.055
    }
   ],
   "calendar": [
@@ -560,11 +586,11 @@
  "moneyflow": {
   "asOf": "2026-12-30T21:00:00Z",
   "asOfLabel": "Dec 30, 2026",
-  "flowWindow": "Dec 23\u2013Dec 30, 2026 (last 5 sessions)",
+  "flowWindow": "Dec 23–Dec 30, 2026 (last 5 sessions)",
   "stale": true,
-  "staleDays": 2,
-  "staleText": "Stale \u2014 2 days old. Do not trade on this as current flow.",
-  "nextUpdateLabel": "Sat, Jan 2, 2027 \u00b7 11:00 AM",
+  "staleDays": 3,
+  "staleText": "Stale — 3 days old. Do not trade on this as current flow.",
+  "nextUpdateLabel": "Sat, Jan 9, 2027 · 11:00 AM",
   "sharpMoneyDate": "Dec 28, 2026",
   "verdict": {
    "headline": "Money in over the last 5 sessions. Sharp money grew its S&P short.",
@@ -574,7 +600,7 @@
     "estimated": "nothing in the shape names a driver. No one-day print dominates.",
     "unknown": "the actual buyer. Creations cannot name who, or why."
    },
-   "body": "Net +$2.73B in across 25 funds, Dec 23\u2013Dec 30. Biggest in: RSP +$2.26B, QQQ +$1.94B. Biggest out: IWM \u2212$1.70B, XLF \u2212$1.02B. 6 of 11 sectors took money in. The 25 overlap (sectors sit inside SPY/QQQ), so the net is a scale read, not money entering the market."
+   "body": "Net +$2.73B in across 25 funds, Dec 23–Dec 30. Biggest in: RSP +$2.26B, QQQ +$1.94B. Biggest out: IWM −$1.70B, XLF −$1.02B. 6 of 11 sectors took money in. The 25 overlap (sectors sit inside SPY/QQQ), so the net is a scale read, not money entering the market."
   },
   "moneyIn": {
    "title": "Money in",
@@ -616,31 +642,31 @@
   },
   "moneyOut": {
    "title": "Money out",
-   "big": "\u2212$5.06B",
+   "big": "−$5.06B",
    "rows": [
     {
      "ticker": "IWM",
-     "name": "Small caps (\u22122.3%)",
-     "amount": "\u2212$1.70B"
+     "name": "Small caps (−2.3%)",
+     "amount": "−$1.70B"
     },
     {
      "ticker": "XLF",
-     "name": "Financials (\u22122.0%)",
-     "amount": "\u2212$1.02B"
+     "name": "Financials (−2.0%)",
+     "amount": "−$1.02B"
     },
     {
      "ticker": "SPY",
-     "name": "S&P 500 (\u22120.1%)",
-     "amount": "\u2212$857M"
+     "name": "S&P 500 (−0.1%)",
+     "amount": "−$857M"
     },
     {
      "ticker": "GLD",
-     "name": "Gold (\u22120.3%)",
-     "amount": "\u2212$397M"
+     "name": "Gold (−0.3%)",
+     "amount": "−$397M"
     }
    ],
    "sub": "Biggest outflows",
-   "note": "Biggest scaled outflow: USO \u2212$118M is \u22126.9% of its fund. 12 of 25 funds lost money over the 5 sessions."
+   "note": "Biggest scaled outflow: USO −$118M is −6.9% of its fund. 12 of 25 funds lost money over the 5 sessions."
   },
   "sharpMoney": {
    "title": "Sharp money",
@@ -648,28 +674,28 @@
    "rows": [
     {
      "ticker": "10Y",
-     "name": "Short now \u2212804,483",
-     "amount": "\u221271,277"
+     "name": "Short now −804,483",
+     "amount": "−71,277"
     },
     {
      "ticker": "S&P",
-     "name": "Short now \u2212142,663",
-     "amount": "\u221230,512"
+     "name": "Short now −142,663",
+     "amount": "−30,512"
     },
     {
      "ticker": "Gold",
      "name": "Long now +166,059",
-     "amount": "\u22123,754"
+     "amount": "−3,754"
     },
     {
      "ticker": "Russell",
-     "name": "Short now \u221248,608",
+     "name": "Short now −48,608",
      "amount": "+2,644"
     },
     {
      "ticker": "Nasdaq",
      "name": "Long now +40,290",
-     "amount": "\u2212919"
+     "amount": "−919"
     }
    ],
    "sub": "Futures positions Dec 28, change vs Dec 21",
