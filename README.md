@@ -1,7 +1,7 @@
 # Market Leaders
 
 Public market monitor: liquid leaders, insider flow, money flow.
-Next.js on Vercel, Neon Postgres, data pushed daily from the Market Monitor space.
+One Vercel serverless function (api/index.mjs) rendering HTML from Neon Postgres, data pushed daily from the Market Leaders space. No framework: Next.js shipped 103KB of JS for a page whose only client work is tabs/sort/theme (~1.5KB inline). Removed Jan 2 2027.
 
 ## Daily data push
 1. Export space payloads (getbootstrap, gethome, getmoneyflow) into data/seed.json shape {bootstrap, insider, moneyflow}.

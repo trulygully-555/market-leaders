@@ -53,7 +53,12 @@ payload.snapshot.backup = {
   unknownThemes: scan.meta.unknownThemes,
 };
 payload.snapshot.migration = `backup scan, verdict carried from ${String(base.snapshot?.asOf || "").slice(0, 10)}`;
-payload.history = [{ createdAt: now, verdict: payload.snapshot.verdict?.call || "" }, ...(payload.history || [])]; // UI renders the full history list; no cap
+// One history entry per ET day: repeated backup runs replace today's
+// entry instead of growing the payload (and every render) without bound.
+payload.history = [
+  { createdAt: now, verdict: payload.snapshot.verdict?.call || "" },
+  ...(payload.history || []).filter((h) => etDate(new Date(h.createdAt)) !== todayET),
+];
 
 await sql`insert into snapshots (kind, as_of, payload) values ('bootstrap', ${now}, ${JSON.stringify(payload)}::jsonb)
   on conflict (kind, as_of) do update set payload = excluded.payload, created_at = now()`;
