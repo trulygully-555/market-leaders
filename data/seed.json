@@ -1,8 +1,8 @@
 {
  "bootstrap": {
-  "asOf": "2027-01-02T00:04:01.055Z",
+  "asOf": "2027-01-02T16:54:58.124Z",
   "snapshot": {
-   "asOf": "2027-01-02T00:04:01.055Z",
+   "asOf": "2027-01-02T16:54:58.124Z",
    "universe": 109,
    "tiers": {
     "leading": 14,
@@ -407,10 +407,14 @@
      "Failed breakouts multiply in former leaders — flip to short prep."
     ]
    },
-   "migration": "leading +0, lagging +0 vs Jan 1, 7:00 PM",
+   "migration": "leading +0, lagging +0 vs Jan 1, 7:04 PM",
    "intraday": false
   },
   "history": [
+   {
+    "createdAt": "2027-01-02T16:54:58.127Z",
+    "verdict": "Long leaders only. Small."
+   },
    {
     "createdAt": "2027-01-02T00:04:01.084Z",
     "verdict": "Long leaders only. Small."
@@ -421,10 +425,6 @@
    },
    {
     "createdAt": "2027-01-01T21:21:00.146Z",
-    "verdict": "Long leaders only. Small."
-   },
-   {
-    "createdAt": "2027-01-01T19:54:12.777Z",
     "verdict": "Long leaders only. Small."
    }
   ]
@@ -587,9 +587,9 @@
   "asOf": "2026-12-30T21:00:00Z",
   "asOfLabel": "Dec 30, 2026",
   "flowWindow": "Dec 23–Dec 30, 2026 (last 5 sessions)",
-  "stale": true,
+  "stale": false,
   "staleDays": 3,
-  "staleText": "Stale — 3 days old. Do not trade on this as current flow.",
+  "staleText": "Latest published flows. Checked Sat, Jan 2, 11:55 AM.",
   "nextUpdateLabel": "Sat, Jan 9, 2027 · 11:00 AM",
   "sharpMoneyDate": "Dec 28, 2026",
   "verdict": {
